@@ -1,0 +1,16 @@
+family,train,c1,c2,val,test
+BENIGN,2841716.0,157328.0,157321.0,0.0,2808719.0
+Botnet Ares,0.0,0.0,0.0,0.0,14281.0
+DDoS-HOIC,108354.0,0.0,0.0,0.0,0.0
+DDoS-LOIC-HTTP,28886.0,0.0,0.0,0.0,0.0
+DDoS-LOIC-UDP,232.0,0.0,0.0,0.0,0.0
+DoS GoldenEye,2304.0,0.0,0.0,0.0,0.0
+DoS Hulk,180810.0,0.0,0.0,0.0,0.0
+DoS Slowloris,838.0,0.0,0.0,0.0,0.0
+Infiltration - Communication Victim Attacker,0.0,0.0,0.0,0.0,19.0
+Infiltration - Dropbox Download,0.0,0.0,0.0,0.0,8.0
+Infiltration - NMAP Portscan,0.0,0.0,0.0,0.0,8934.0
+SSH-BruteForce,9437.0,0.0,0.0,0.0,0.0
+Web Attack - Brute Force,0.0,0.0,0.0,0.0,9.0
+Web Attack - SQL,0.0,0.0,0.0,0.0,1.0
+Web Attack - XSS,0.0,0.0,0.0,0.0,18.0

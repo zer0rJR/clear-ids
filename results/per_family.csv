@@ -1,0 +1,865 @@
+dataset,setting,seed,sample_fraction,window_minutes,alpha_target,method,stage2,share,family,status,flows,hits,recall_pct,included_in_macro
+cic2017,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Portscan,unseen,159066,81064,50.96249355613393,True
+cic2017,standard,0,1.0,15,0.01,static,off,0.0,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,0,1.0,15,0.01,static,off,0.0,Portscan,unseen,159066,159006,99.96227980838142,True
+cic2017,standard,0,1.0,15,0.01,naive,off,0.0,DDoS,unseen,95144,66838,70.24930631463886,True
+cic2017,standard,0,1.0,15,0.01,naive,off,0.0,Portscan,unseen,159066,116529,73.25827015201237,True
+cic2017,standard,0,1.0,15,0.01,flow_review,off,0.0,DDoS,unseen,95144,66843,70.25456150676868,True
+cic2017,standard,0,1.0,15,0.01,flow_review,off,0.0,Portscan,unseen,159066,116549,73.27084354921857,True
+cic2017,standard,0,1.0,15,0.01,clear,off,0.0,DDoS,unseen,95144,93899,98.69145715967376,True
+cic2017,standard,0,1.0,15,0.01,clear,off,0.0,Portscan,unseen,159066,158127,99.40967900116932,True
+cic2017,standard,0,1.0,15,0.01,oracle,off,0.0,DDoS,unseen,95144,94253,99.06352476246532,True
+cic2017,standard,0,1.0,15,0.01,oracle,off,0.0,Portscan,unseen,159066,158078,99.37887417801416,True
+cic2017,standard,0,1.0,15,0.01,static,flow,0.2,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,0,1.0,15,0.01,static,flow,0.2,Portscan,unseen,159066,159005,99.96165113852112,True
+cic2017,standard,0,1.0,15,0.01,naive,flow,0.2,DDoS,unseen,95144,66636,70.03699655259396,True
+cic2017,standard,0,1.0,15,0.01,naive,flow,0.2,Portscan,unseen,159066,116486,73.23123734801906,True
+cic2017,standard,0,1.0,15,0.01,flow_review,flow,0.2,DDoS,unseen,95144,66651,70.05276212898343,True
+cic2017,standard,0,1.0,15,0.01,flow_review,flow,0.2,Portscan,unseen,159066,116486,73.23123734801906,True
+cic2017,standard,0,1.0,15,0.01,clear,flow,0.2,DDoS,unseen,95144,93687,98.4686370133692,True
+cic2017,standard,0,1.0,15,0.01,clear,flow,0.2,Portscan,unseen,159066,158086,99.38390353689664,True
+cic2017,standard,0,1.0,15,0.01,oracle,flow,0.2,DDoS,unseen,95144,94106,98.90902211384848,True
+cic2017,standard,0,1.0,15,0.01,oracle,flow,0.2,Portscan,unseen,159066,158048,99.36001408220487,True
+cic2017,standard,0,1.0,15,0.01,static,group,0.2,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,0,1.0,15,0.01,static,group,0.2,Portscan,unseen,159066,159066,100.0,True
+cic2017,standard,0,1.0,15,0.01,naive,group,0.2,DDoS,unseen,95144,66636,70.03699655259396,True
+cic2017,standard,0,1.0,15,0.01,naive,group,0.2,Portscan,unseen,159066,117125,73.63295738875686,True
+cic2017,standard,0,1.0,15,0.01,flow_review,group,0.2,DDoS,unseen,95144,66651,70.05276212898343,True
+cic2017,standard,0,1.0,15,0.01,flow_review,group,0.2,Portscan,unseen,159066,117125,73.63295738875686,True
+cic2017,standard,0,1.0,15,0.01,clear,group,0.2,DDoS,unseen,95144,93687,98.4686370133692,True
+cic2017,standard,0,1.0,15,0.01,clear,group,0.2,Portscan,unseen,159066,159066,100.0,True
+cic2017,standard,0,1.0,15,0.01,oracle,group,0.2,DDoS,unseen,95144,94106,98.90902211384848,True
+cic2017,standard,0,1.0,15,0.01,oracle,group,0.2,Portscan,unseen,159066,159064,99.99874266027938,True
+cic2017,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Portscan,unseen,159066,81057,50.958092867111766,True
+cic2017,standard,1,1.0,15,0.01,static,off,0.0,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,1,1.0,15,0.01,static,off,0.0,Portscan,unseen,159066,158999,99.95787911935926,True
+cic2017,standard,1,1.0,15,0.01,naive,off,0.0,DDoS,unseen,95144,67235,70.66656856974691,True
+cic2017,standard,1,1.0,15,0.01,naive,off,0.0,Portscan,unseen,159066,116504,73.24255340550464,True
+cic2017,standard,1,1.0,15,0.01,flow_review,off,0.0,DDoS,unseen,95144,67251,70.68338518456235,True
+cic2017,standard,1,1.0,15,0.01,flow_review,off,0.0,Portscan,unseen,159066,116524,73.25512680271082,True
+cic2017,standard,1,1.0,15,0.01,clear,off,0.0,DDoS,unseen,95144,94497,99.31997813840074,True
+cic2017,standard,1,1.0,15,0.01,clear,off,0.0,Portscan,unseen,159066,158097,99.39081890536004,True
+cic2017,standard,1,1.0,15,0.01,oracle,off,0.0,DDoS,unseen,95144,94666,99.4976036323888,True
+cic2017,standard,1,1.0,15,0.01,oracle,off,0.0,Portscan,unseen,159066,158053,99.36315743150642,True
+cic2017,standard,1,1.0,15,0.01,static,flow,0.2,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,1,1.0,15,0.01,static,flow,0.2,Portscan,unseen,159066,158996,99.95599310977833,True
+cic2017,standard,1,1.0,15,0.01,naive,flow,0.2,DDoS,unseen,95144,67176,70.60455730261498,True
+cic2017,standard,1,1.0,15,0.01,naive,flow,0.2,Portscan,unseen,159066,116500,73.24003872606339,True
+cic2017,standard,1,1.0,15,0.01,flow_review,flow,0.2,DDoS,unseen,95144,67182,70.61086353317077,True
+cic2017,standard,1,1.0,15,0.01,flow_review,flow,0.2,Portscan,unseen,159066,116520,73.25261212326959,True
+cic2017,standard,1,1.0,15,0.01,clear,flow,0.2,DDoS,unseen,95144,94497,99.31997813840074,True
+cic2017,standard,1,1.0,15,0.01,clear,flow,0.2,Portscan,unseen,159066,158088,99.38516087661725,True
+cic2017,standard,1,1.0,15,0.01,oracle,flow,0.2,DDoS,unseen,95144,94666,99.4976036323888,True
+cic2017,standard,1,1.0,15,0.01,oracle,flow,0.2,Portscan,unseen,159066,158052,99.3625287616461,True
+cic2017,standard,1,1.0,15,0.01,static,group,0.2,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,1,1.0,15,0.01,static,group,0.2,Portscan,unseen,159066,159066,100.0,True
+cic2017,standard,1,1.0,15,0.01,naive,group,0.2,DDoS,unseen,95144,67176,70.60455730261498,True
+cic2017,standard,1,1.0,15,0.01,naive,group,0.2,Portscan,unseen,159066,117125,73.63295738875686,True
+cic2017,standard,1,1.0,15,0.01,flow_review,group,0.2,DDoS,unseen,95144,67176,70.60455730261498,True
+cic2017,standard,1,1.0,15,0.01,flow_review,group,0.2,Portscan,unseen,159066,117145,73.64553078596306,True
+cic2017,standard,1,1.0,15,0.01,clear,group,0.2,DDoS,unseen,95144,94497,99.31997813840074,True
+cic2017,standard,1,1.0,15,0.01,clear,group,0.2,Portscan,unseen,159066,159066,100.0,True
+cic2017,standard,1,1.0,15,0.01,oracle,group,0.2,DDoS,unseen,95144,94666,99.4976036323888,True
+cic2017,standard,1,1.0,15,0.01,oracle,group,0.2,Portscan,unseen,159066,159064,99.99874266027938,True
+cic2017,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Portscan,unseen,159066,24607,15.46967925263727,True
+cic2017,standard,2,1.0,15,0.01,static,off,0.0,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,2,1.0,15,0.01,static,off,0.0,Portscan,unseen,159066,159060,99.99622798083814,True
+cic2017,standard,2,1.0,15,0.01,naive,off,0.0,DDoS,unseen,95144,66805,70.21462204658202,True
+cic2017,standard,2,1.0,15,0.01,naive,off,0.0,Portscan,unseen,159066,116522,73.25386946299021,True
+cic2017,standard,2,1.0,15,0.01,flow_review,off,0.0,DDoS,unseen,95144,66817,70.2272345076936,True
+cic2017,standard,2,1.0,15,0.01,flow_review,off,0.0,Portscan,unseen,159066,116532,73.2601561615933,True
+cic2017,standard,2,1.0,15,0.01,clear,off,0.0,DDoS,unseen,95144,93709,98.49175985874044,True
+cic2017,standard,2,1.0,15,0.01,clear,off,0.0,Portscan,unseen,159066,158126,99.40905033130902,True
+cic2017,standard,2,1.0,15,0.01,oracle,off,0.0,DDoS,unseen,95144,94141,98.94580845875726,True
+cic2017,standard,2,1.0,15,0.01,oracle,off,0.0,Portscan,unseen,159066,158080,99.38013151773478,True
+cic2017,standard,2,1.0,15,0.01,static,flow,0.2,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,2,1.0,15,0.01,static,flow,0.2,Portscan,unseen,159066,159060,99.99622798083814,True
+cic2017,standard,2,1.0,15,0.01,naive,flow,0.2,DDoS,unseen,95144,66656,70.05801732111325,True
+cic2017,standard,2,1.0,15,0.01,naive,flow,0.2,Portscan,unseen,159066,116517,73.25072611368866,True
+cic2017,standard,2,1.0,15,0.01,flow_review,flow,0.2,DDoS,unseen,95144,66664,70.06642562852097,True
+cic2017,standard,2,1.0,15,0.01,flow_review,flow,0.2,Portscan,unseen,159066,116527,73.25701281229175,True
+cic2017,standard,2,1.0,15,0.01,clear,flow,0.2,DDoS,unseen,95144,93610,98.38770705456992,True
+cic2017,standard,2,1.0,15,0.01,clear,flow,0.2,Portscan,unseen,159066,158120,99.40527831214716,True
+cic2017,standard,2,1.0,15,0.01,oracle,flow,0.2,DDoS,unseen,95144,94053,98.85331707727235,True
+cic2017,standard,2,1.0,15,0.01,oracle,flow,0.2,Portscan,unseen,159066,158074,99.37635949857292,True
+cic2017,standard,2,1.0,15,0.01,static,group,0.2,DDoS,unseen,95144,95144,100.0,True
+cic2017,standard,2,1.0,15,0.01,static,group,0.2,Portscan,unseen,159066,159066,100.0,True
+cic2017,standard,2,1.0,15,0.01,naive,group,0.2,DDoS,unseen,95144,66656,70.05801732111325,True
+cic2017,standard,2,1.0,15,0.01,naive,group,0.2,Portscan,unseen,159066,117125,73.63295738875686,True
+cic2017,standard,2,1.0,15,0.01,flow_review,group,0.2,DDoS,unseen,95144,66668,70.07062978222484,True
+cic2017,standard,2,1.0,15,0.01,flow_review,group,0.2,Portscan,unseen,159066,117135,73.63924408735997,True
+cic2017,standard,2,1.0,15,0.01,clear,group,0.2,DDoS,unseen,95144,93610,98.38770705456992,True
+cic2017,standard,2,1.0,15,0.01,clear,group,0.2,Portscan,unseen,159066,159066,100.0,True
+cic2017,standard,2,1.0,15,0.01,oracle,group,0.2,DDoS,unseen,95144,94053,98.85331707727235,True
+cic2017,standard,2,1.0,15,0.01,oracle,group,0.2,Portscan,unseen,159066,159064,99.99874266027938,True
+cic2018,standard,0,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Botnet Ares,unseen,14281,7424,51.98515510118339,True
+cic2018,standard,0,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Infiltration - Dropbox Download,unseen,8,3,37.5,False
+cic2018,standard,0,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Infiltration - NMAP Portscan,unseen,8934,272,3.0445489142601296,True
+cic2018,standard,0,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Web Attack - Brute Force,unseen,9,9,100.0,False
+cic2018,standard,0,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Web Attack - XSS,unseen,18,18,100.0,False
+cic2018,standard,0,0.1,60,0.01,static,off,0.0,Botnet Ares,unseen,14281,6297,44.09355087178769,True
+cic2018,standard,0,0.1,60,0.01,static,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,static,off,0.0,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,static,off,0.0,Infiltration - NMAP Portscan,unseen,8934,236,2.6415939109021713,True
+cic2018,standard,0,0.1,60,0.01,static,off,0.0,Web Attack - Brute Force,unseen,9,9,100.0,False
+cic2018,standard,0,0.1,60,0.01,static,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,static,off,0.0,Web Attack - XSS,unseen,18,18,100.0,False
+cic2018,standard,0,0.1,60,0.01,naive,off,0.0,Botnet Ares,unseen,14281,433,3.032000560184861,True
+cic2018,standard,0,0.1,60,0.01,naive,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,naive,off,0.0,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,naive,off,0.0,Infiltration - NMAP Portscan,unseen,8934,236,2.6415939109021713,True
+cic2018,standard,0,0.1,60,0.01,naive,off,0.0,Web Attack - Brute Force,unseen,9,8,88.88888888888889,False
+cic2018,standard,0,0.1,60,0.01,naive,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,naive,off,0.0,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,flow_review,off,0.0,Botnet Ares,unseen,14281,433,3.032000560184861,True
+cic2018,standard,0,0.1,60,0.01,flow_review,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,flow_review,off,0.0,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,flow_review,off,0.0,Infiltration - NMAP Portscan,unseen,8934,236,2.6415939109021713,True
+cic2018,standard,0,0.1,60,0.01,flow_review,off,0.0,Web Attack - Brute Force,unseen,9,8,88.88888888888889,False
+cic2018,standard,0,0.1,60,0.01,flow_review,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,flow_review,off,0.0,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,clear,off,0.0,Botnet Ares,unseen,14281,6227,43.603389118409076,True
+cic2018,standard,0,0.1,60,0.01,clear,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,clear,off,0.0,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,clear,off,0.0,Infiltration - NMAP Portscan,unseen,8934,236,2.6415939109021713,True
+cic2018,standard,0,0.1,60,0.01,clear,off,0.0,Web Attack - Brute Force,unseen,9,8,88.88888888888889,False
+cic2018,standard,0,0.1,60,0.01,clear,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,clear,off,0.0,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,oracle,off,0.0,Botnet Ares,unseen,14281,6297,44.09355087178769,True
+cic2018,standard,0,0.1,60,0.01,oracle,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,oracle,off,0.0,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,oracle,off,0.0,Infiltration - NMAP Portscan,unseen,8934,236,2.6415939109021713,True
+cic2018,standard,0,0.1,60,0.01,oracle,off,0.0,Web Attack - Brute Force,unseen,9,9,100.0,False
+cic2018,standard,0,0.1,60,0.01,oracle,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,oracle,off,0.0,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,static,flow,0.2,Botnet Ares,unseen,14281,6361,44.541698760591,True
+cic2018,standard,0,0.1,60,0.01,static,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,static,flow,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,static,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,236,2.6415939109021713,True
+cic2018,standard,0,0.1,60,0.01,static,flow,0.2,Web Attack - Brute Force,unseen,9,9,100.0,False
+cic2018,standard,0,0.1,60,0.01,static,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,static,flow,0.2,Web Attack - XSS,unseen,18,18,100.0,False
+cic2018,standard,0,0.1,60,0.01,naive,flow,0.2,Botnet Ares,unseen,14281,55,0.38512709194034034,True
+cic2018,standard,0,0.1,60,0.01,naive,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,naive,flow,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,naive,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,236,2.6415939109021713,True
+cic2018,standard,0,0.1,60,0.01,naive,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,0,0.1,60,0.01,naive,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,naive,flow,0.2,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,flow_review,flow,0.2,Botnet Ares,unseen,14281,56,0.3921294027028919,True
+cic2018,standard,0,0.1,60,0.01,flow_review,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,flow_review,flow,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,flow_review,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,236,2.6415939109021713,True
+cic2018,standard,0,0.1,60,0.01,flow_review,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,0,0.1,60,0.01,flow_review,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,flow_review,flow,0.2,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,clear,flow,0.2,Botnet Ares,unseen,14281,3495,24.47307611511799,True
+cic2018,standard,0,0.1,60,0.01,clear,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,clear,flow,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,clear,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,236,2.6415939109021713,True
+cic2018,standard,0,0.1,60,0.01,clear,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,0,0.1,60,0.01,clear,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,clear,flow,0.2,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,oracle,flow,0.2,Botnet Ares,unseen,14281,5923,41.474686646593376,True
+cic2018,standard,0,0.1,60,0.01,oracle,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,0,0.1,60,0.01,oracle,flow,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,oracle,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,236,2.6415939109021713,True
+cic2018,standard,0,0.1,60,0.01,oracle,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,0,0.1,60,0.01,oracle,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,oracle,flow,0.2,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,static,group,0.2,Botnet Ares,unseen,14281,6297,44.09355087178769,True
+cic2018,standard,0,0.1,60,0.01,static,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,0,0.1,60,0.01,static,group,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,static,group,0.2,Infiltration - NMAP Portscan,unseen,8934,8372,93.70942466980077,True
+cic2018,standard,0,0.1,60,0.01,static,group,0.2,Web Attack - Brute Force,unseen,9,9,100.0,False
+cic2018,standard,0,0.1,60,0.01,static,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,static,group,0.2,Web Attack - XSS,unseen,18,18,100.0,False
+cic2018,standard,0,0.1,60,0.01,naive,group,0.2,Botnet Ares,unseen,14281,2,0.014004621525103284,True
+cic2018,standard,0,0.1,60,0.01,naive,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,0,0.1,60,0.01,naive,group,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,naive,group,0.2,Infiltration - NMAP Portscan,unseen,8934,5999,67.14797403178868,True
+cic2018,standard,0,0.1,60,0.01,naive,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,0,0.1,60,0.01,naive,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,naive,group,0.2,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,flow_review,group,0.2,Botnet Ares,unseen,14281,2,0.014004621525103284,True
+cic2018,standard,0,0.1,60,0.01,flow_review,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,0,0.1,60,0.01,flow_review,group,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,flow_review,group,0.2,Infiltration - NMAP Portscan,unseen,8934,5999,67.14797403178868,True
+cic2018,standard,0,0.1,60,0.01,flow_review,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,0,0.1,60,0.01,flow_review,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,flow_review,group,0.2,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,clear,group,0.2,Botnet Ares,unseen,14281,2734,19.14431762481619,True
+cic2018,standard,0,0.1,60,0.01,clear,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,0,0.1,60,0.01,clear,group,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,clear,group,0.2,Infiltration - NMAP Portscan,unseen,8934,8372,93.70942466980077,True
+cic2018,standard,0,0.1,60,0.01,clear,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,0,0.1,60,0.01,clear,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,clear,group,0.2,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,0,0.1,60,0.01,oracle,group,0.2,Botnet Ares,unseen,14281,5892,41.257615012954275,True
+cic2018,standard,0,0.1,60,0.01,oracle,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,0,0.1,60,0.01,oracle,group,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,0,0.1,60,0.01,oracle,group,0.2,Infiltration - NMAP Portscan,unseen,8934,8372,93.70942466980077,True
+cic2018,standard,0,0.1,60,0.01,oracle,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,0,0.1,60,0.01,oracle,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,0,0.1,60,0.01,oracle,group,0.2,Web Attack - XSS,unseen,18,12,66.66666666666667,False
+cic2018,standard,1,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Botnet Ares,unseen,14281,7347,51.44597717246691,True
+cic2018,standard,1,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Infiltration - Dropbox Download,unseen,8,4,50.0,False
+cic2018,standard,1,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Infiltration - NMAP Portscan,unseen,8934,363,4.063129617192747,True
+cic2018,standard,1,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Web Attack - Brute Force,unseen,9,9,100.0,False
+cic2018,standard,1,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Web Attack - XSS,unseen,18,18,100.0,False
+cic2018,standard,1,0.1,60,0.01,static,off,0.0,Botnet Ares,unseen,14281,8,0.056018486100413135,True
+cic2018,standard,1,0.1,60,0.01,static,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,static,off,0.0,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,static,off,0.0,Infiltration - NMAP Portscan,unseen,8934,168,1.880456682337139,True
+cic2018,standard,1,0.1,60,0.01,static,off,0.0,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,static,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,static,off,0.0,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,1,0.1,60,0.01,naive,off,0.0,Botnet Ares,unseen,14281,8,0.056018486100413135,True
+cic2018,standard,1,0.1,60,0.01,naive,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,naive,off,0.0,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,naive,off,0.0,Infiltration - NMAP Portscan,unseen,8934,228,2.552048354600403,True
+cic2018,standard,1,0.1,60,0.01,naive,off,0.0,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,naive,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,naive,off,0.0,Web Attack - XSS,unseen,18,10,55.55555555555556,False
+cic2018,standard,1,0.1,60,0.01,flow_review,off,0.0,Botnet Ares,unseen,14281,8,0.056018486100413135,True
+cic2018,standard,1,0.1,60,0.01,flow_review,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,flow_review,off,0.0,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,flow_review,off,0.0,Infiltration - NMAP Portscan,unseen,8934,228,2.552048354600403,True
+cic2018,standard,1,0.1,60,0.01,flow_review,off,0.0,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,flow_review,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,flow_review,off,0.0,Web Attack - XSS,unseen,18,10,55.55555555555556,False
+cic2018,standard,1,0.1,60,0.01,clear,off,0.0,Botnet Ares,unseen,14281,1957,13.703522162313563,True
+cic2018,standard,1,0.1,60,0.01,clear,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,clear,off,0.0,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,clear,off,0.0,Infiltration - NMAP Portscan,unseen,8934,316,3.537049473919857,True
+cic2018,standard,1,0.1,60,0.01,clear,off,0.0,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,clear,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,clear,off,0.0,Web Attack - XSS,unseen,18,10,55.55555555555556,False
+cic2018,standard,1,0.1,60,0.01,oracle,off,0.0,Botnet Ares,unseen,14281,5148,36.04789580561585,True
+cic2018,standard,1,0.1,60,0.01,oracle,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,oracle,off,0.0,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,oracle,off,0.0,Infiltration - NMAP Portscan,unseen,8934,228,2.552048354600403,True
+cic2018,standard,1,0.1,60,0.01,oracle,off,0.0,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,oracle,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,oracle,off,0.0,Web Attack - XSS,unseen,18,10,55.55555555555556,False
+cic2018,standard,1,0.1,60,0.01,static,flow,0.2,Botnet Ares,unseen,14281,36,0.2520831874518591,True
+cic2018,standard,1,0.1,60,0.01,static,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,static,flow,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,static,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,168,1.880456682337139,True
+cic2018,standard,1,0.1,60,0.01,static,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,static,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,static,flow,0.2,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,1,0.1,60,0.01,naive,flow,0.2,Botnet Ares,unseen,14281,30,0.21006932287654925,True
+cic2018,standard,1,0.1,60,0.01,naive,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,naive,flow,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,naive,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,168,1.880456682337139,True
+cic2018,standard,1,0.1,60,0.01,naive,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,naive,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,naive,flow,0.2,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,1,0.1,60,0.01,flow_review,flow,0.2,Botnet Ares,unseen,14281,30,0.21006932287654925,True
+cic2018,standard,1,0.1,60,0.01,flow_review,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,flow_review,flow,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,flow_review,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,168,1.880456682337139,True
+cic2018,standard,1,0.1,60,0.01,flow_review,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,flow_review,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,flow_review,flow,0.2,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,1,0.1,60,0.01,clear,flow,0.2,Botnet Ares,unseen,14281,40,0.28009243050206567,True
+cic2018,standard,1,0.1,60,0.01,clear,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,clear,flow,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,clear,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,294,3.290799194089993,True
+cic2018,standard,1,0.1,60,0.01,clear,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,clear,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,clear,flow,0.2,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,1,0.1,60,0.01,oracle,flow,0.2,Botnet Ares,unseen,14281,1110,7.772564946432323,True
+cic2018,standard,1,0.1,60,0.01,oracle,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,1,0.1,60,0.01,oracle,flow,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,oracle,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,168,1.880456682337139,True
+cic2018,standard,1,0.1,60,0.01,oracle,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,oracle,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,oracle,flow,0.2,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,1,0.1,60,0.01,static,group,0.2,Botnet Ares,unseen,14281,8,0.056018486100413135,True
+cic2018,standard,1,0.1,60,0.01,static,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,1,0.1,60,0.01,static,group,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,static,group,0.2,Infiltration - NMAP Portscan,unseen,8934,8119,90.87754645175733,True
+cic2018,standard,1,0.1,60,0.01,static,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,static,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,static,group,0.2,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,1,0.1,60,0.01,naive,group,0.2,Botnet Ares,unseen,14281,8,0.056018486100413135,True
+cic2018,standard,1,0.1,60,0.01,naive,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,1,0.1,60,0.01,naive,group,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,naive,group,0.2,Infiltration - NMAP Portscan,unseen,8934,5339,59.76046563689277,True
+cic2018,standard,1,0.1,60,0.01,naive,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,naive,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,naive,group,0.2,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,1,0.1,60,0.01,flow_review,group,0.2,Botnet Ares,unseen,14281,8,0.056018486100413135,True
+cic2018,standard,1,0.1,60,0.01,flow_review,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,1,0.1,60,0.01,flow_review,group,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,flow_review,group,0.2,Infiltration - NMAP Portscan,unseen,8934,5339,59.76046563689277,True
+cic2018,standard,1,0.1,60,0.01,flow_review,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,flow_review,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,flow_review,group,0.2,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,1,0.1,60,0.01,clear,group,0.2,Botnet Ares,unseen,14281,854,5.979973391219103,True
+cic2018,standard,1,0.1,60,0.01,clear,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,1,0.1,60,0.01,clear,group,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,clear,group,0.2,Infiltration - NMAP Portscan,unseen,8934,8170,91.4483993731811,True
+cic2018,standard,1,0.1,60,0.01,clear,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,clear,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,clear,group,0.2,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,1,0.1,60,0.01,oracle,group,0.2,Botnet Ares,unseen,14281,1137,7.961627337021217,True
+cic2018,standard,1,0.1,60,0.01,oracle,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,1,0.1,60,0.01,oracle,group,0.2,Infiltration - Dropbox Download,unseen,8,2,25.0,False
+cic2018,standard,1,0.1,60,0.01,oracle,group,0.2,Infiltration - NMAP Portscan,unseen,8934,8352,93.48556077904634,True
+cic2018,standard,1,0.1,60,0.01,oracle,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,1,0.1,60,0.01,oracle,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,1,0.1,60,0.01,oracle,group,0.2,Web Attack - XSS,unseen,18,6,33.333333333333336,False
+cic2018,standard,2,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Botnet Ares,unseen,14281,6434,45.05286744625727,True
+cic2018,standard,2,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Infiltration - Dropbox Download,unseen,8,4,50.0,False
+cic2018,standard,2,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Infiltration - NMAP Portscan,unseen,8934,336,3.760913364674278,True
+cic2018,standard,2,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Web Attack - Brute Force,unseen,9,9,100.0,False
+cic2018,standard,2,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,Predictive entropy adapted to LightGBM,entropy,,Web Attack - XSS,unseen,18,18,100.0,False
+cic2018,standard,2,0.1,60,0.01,static,off,0.0,Botnet Ares,unseen,14281,6287,44.023527764162175,True
+cic2018,standard,2,0.1,60,0.01,static,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,static,off,0.0,Infiltration - Dropbox Download,unseen,8,4,50.0,False
+cic2018,standard,2,0.1,60,0.01,static,off,0.0,Infiltration - NMAP Portscan,unseen,8934,332,3.7161405865233936,True
+cic2018,standard,2,0.1,60,0.01,static,off,0.0,Web Attack - Brute Force,unseen,9,9,100.0,False
+cic2018,standard,2,0.1,60,0.01,static,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,static,off,0.0,Web Attack - XSS,unseen,18,18,100.0,False
+cic2018,standard,2,0.1,60,0.01,naive,off,0.0,Botnet Ares,unseen,14281,6,0.04201386457530985,True
+cic2018,standard,2,0.1,60,0.01,naive,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,naive,off,0.0,Infiltration - Dropbox Download,unseen,8,1,12.5,False
+cic2018,standard,2,0.1,60,0.01,naive,off,0.0,Infiltration - NMAP Portscan,unseen,8934,284,3.1788672487127827,True
+cic2018,standard,2,0.1,60,0.01,naive,off,0.0,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,naive,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,naive,off,0.0,Web Attack - XSS,unseen,18,11,61.111111111111114,False
+cic2018,standard,2,0.1,60,0.01,flow_review,off,0.0,Botnet Ares,unseen,14281,6,0.04201386457530985,True
+cic2018,standard,2,0.1,60,0.01,flow_review,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,flow_review,off,0.0,Infiltration - Dropbox Download,unseen,8,1,12.5,False
+cic2018,standard,2,0.1,60,0.01,flow_review,off,0.0,Infiltration - NMAP Portscan,unseen,8934,284,3.1788672487127827,True
+cic2018,standard,2,0.1,60,0.01,flow_review,off,0.0,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,flow_review,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,flow_review,off,0.0,Web Attack - XSS,unseen,18,11,61.111111111111114,False
+cic2018,standard,2,0.1,60,0.01,clear,off,0.0,Botnet Ares,unseen,14281,4131,28.926545760100833,True
+cic2018,standard,2,0.1,60,0.01,clear,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,clear,off,0.0,Infiltration - Dropbox Download,unseen,8,1,12.5,False
+cic2018,standard,2,0.1,60,0.01,clear,off,0.0,Infiltration - NMAP Portscan,unseen,8934,294,3.290799194089993,True
+cic2018,standard,2,0.1,60,0.01,clear,off,0.0,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,clear,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,clear,off,0.0,Web Attack - XSS,unseen,18,11,61.111111111111114,False
+cic2018,standard,2,0.1,60,0.01,oracle,off,0.0,Botnet Ares,unseen,14281,5855,40.998529514739865,True
+cic2018,standard,2,0.1,60,0.01,oracle,off,0.0,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,oracle,off,0.0,Infiltration - Dropbox Download,unseen,8,1,12.5,False
+cic2018,standard,2,0.1,60,0.01,oracle,off,0.0,Infiltration - NMAP Portscan,unseen,8934,294,3.290799194089993,True
+cic2018,standard,2,0.1,60,0.01,oracle,off,0.0,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,oracle,off,0.0,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,oracle,off,0.0,Web Attack - XSS,unseen,18,11,61.111111111111114,False
+cic2018,standard,2,0.1,60,0.01,static,flow,0.2,Botnet Ares,unseen,14281,87,0.6092010363419929,True
+cic2018,standard,2,0.1,60,0.01,static,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,static,flow,0.2,Infiltration - Dropbox Download,unseen,8,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,static,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,162,1.8132975151108126,True
+cic2018,standard,2,0.1,60,0.01,static,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,static,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,static,flow,0.2,Web Attack - XSS,unseen,18,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,naive,flow,0.2,Botnet Ares,unseen,14281,83,0.5811917932917863,True
+cic2018,standard,2,0.1,60,0.01,naive,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,naive,flow,0.2,Infiltration - Dropbox Download,unseen,8,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,naive,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,162,1.8132975151108126,True
+cic2018,standard,2,0.1,60,0.01,naive,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,naive,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,naive,flow,0.2,Web Attack - XSS,unseen,18,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,flow_review,flow,0.2,Botnet Ares,unseen,14281,83,0.5811917932917863,True
+cic2018,standard,2,0.1,60,0.01,flow_review,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,flow_review,flow,0.2,Infiltration - Dropbox Download,unseen,8,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,flow_review,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,162,1.8132975151108126,True
+cic2018,standard,2,0.1,60,0.01,flow_review,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,flow_review,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,flow_review,flow,0.2,Web Attack - XSS,unseen,18,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,clear,flow,0.2,Botnet Ares,unseen,14281,1005,7.0373223163644,True
+cic2018,standard,2,0.1,60,0.01,clear,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,clear,flow,0.2,Infiltration - Dropbox Download,unseen,8,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,clear,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,269,3.0109693306469665,True
+cic2018,standard,2,0.1,60,0.01,clear,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,clear,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,clear,flow,0.2,Web Attack - XSS,unseen,18,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,oracle,flow,0.2,Botnet Ares,unseen,14281,1738,12.170016105314755,True
+cic2018,standard,2,0.1,60,0.01,oracle,flow,0.2,Infiltration - Communication Victim Attacker,unseen,19,3,15.789473684210526,False
+cic2018,standard,2,0.1,60,0.01,oracle,flow,0.2,Infiltration - Dropbox Download,unseen,8,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,oracle,flow,0.2,Infiltration - NMAP Portscan,unseen,8934,162,1.8132975151108126,True
+cic2018,standard,2,0.1,60,0.01,oracle,flow,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,oracle,flow,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,oracle,flow,0.2,Web Attack - XSS,unseen,18,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,static,group,0.2,Botnet Ares,unseen,14281,2909,20.369722008262727,True
+cic2018,standard,2,0.1,60,0.01,static,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,2,0.1,60,0.01,static,group,0.2,Infiltration - Dropbox Download,unseen,8,1,12.5,False
+cic2018,standard,2,0.1,60,0.01,static,group,0.2,Infiltration - NMAP Portscan,unseen,8934,8581,96.04880232818446,True
+cic2018,standard,2,0.1,60,0.01,static,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,static,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,static,group,0.2,Web Attack - XSS,unseen,18,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,naive,group,0.2,Botnet Ares,unseen,14281,2499,17.498774595616553,True
+cic2018,standard,2,0.1,60,0.01,naive,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,2,0.1,60,0.01,naive,group,0.2,Infiltration - Dropbox Download,unseen,8,1,12.5,False
+cic2018,standard,2,0.1,60,0.01,naive,group,0.2,Infiltration - NMAP Portscan,unseen,8934,6656,74.5019028430714,True
+cic2018,standard,2,0.1,60,0.01,naive,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,naive,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,naive,group,0.2,Web Attack - XSS,unseen,18,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,flow_review,group,0.2,Botnet Ares,unseen,14281,2499,17.498774595616553,True
+cic2018,standard,2,0.1,60,0.01,flow_review,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,2,0.1,60,0.01,flow_review,group,0.2,Infiltration - Dropbox Download,unseen,8,1,12.5,False
+cic2018,standard,2,0.1,60,0.01,flow_review,group,0.2,Infiltration - NMAP Portscan,unseen,8934,6656,74.5019028430714,True
+cic2018,standard,2,0.1,60,0.01,flow_review,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,flow_review,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,flow_review,group,0.2,Web Attack - XSS,unseen,18,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,clear,group,0.2,Botnet Ares,unseen,14281,2942,20.60079826342693,True
+cic2018,standard,2,0.1,60,0.01,clear,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,2,0.1,60,0.01,clear,group,0.2,Infiltration - Dropbox Download,unseen,8,1,12.5,False
+cic2018,standard,2,0.1,60,0.01,clear,group,0.2,Infiltration - NMAP Portscan,unseen,8934,8142,91.13498992612492,True
+cic2018,standard,2,0.1,60,0.01,clear,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,clear,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,clear,group,0.2,Web Attack - XSS,unseen,18,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,oracle,group,0.2,Botnet Ares,unseen,14281,4529,31.713465443596387,True
+cic2018,standard,2,0.1,60,0.01,oracle,group,0.2,Infiltration - Communication Victim Attacker,unseen,19,5,26.31578947368421,False
+cic2018,standard,2,0.1,60,0.01,oracle,group,0.2,Infiltration - Dropbox Download,unseen,8,1,12.5,False
+cic2018,standard,2,0.1,60,0.01,oracle,group,0.2,Infiltration - NMAP Portscan,unseen,8934,8581,96.04880232818446,True
+cic2018,standard,2,0.1,60,0.01,oracle,group,0.2,Web Attack - Brute Force,unseen,9,0,0.0,False
+cic2018,standard,2,0.1,60,0.01,oracle,group,0.2,Web Attack - SQL,unseen,1,1,100.0,False
+cic2018,standard,2,0.1,60,0.01,oracle,group,0.2,Web Attack - XSS,unseen,18,0,0.0,False
+unsw,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Analysis,known,1853,1853,100.0,True
+unsw,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Backdoor,known,1492,1492,100.0,True
+unsw,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,DoS,known,12682,12677,99.96057404194922,True
+unsw,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Exploits,known,34446,34446,100.0,True
+unsw,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Fuzzers,known,17408,17312,99.44852941176471,True
+unsw,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Generic,known,191961,6469,3.3699553555149224,True
+unsw,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Reconnaissance,known,10796,10773,99.78695813264171,True
+unsw,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Shellcode,known,1143,1143,100.0,True
+unsw,standard,0,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Worms,known,132,132,100.0,True
+unsw,standard,0,1.0,15,0.01,static,off,0.0,Analysis,known,1853,1853,100.0,True
+unsw,standard,0,1.0,15,0.01,static,off,0.0,Backdoor,known,1492,1492,100.0,True
+unsw,standard,0,1.0,15,0.01,static,off,0.0,DoS,known,12682,12682,100.0,True
+unsw,standard,0,1.0,15,0.01,static,off,0.0,Exploits,known,34446,34446,100.0,True
+unsw,standard,0,1.0,15,0.01,static,off,0.0,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,0,1.0,15,0.01,static,off,0.0,Generic,known,191961,191961,100.0,True
+unsw,standard,0,1.0,15,0.01,static,off,0.0,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,0,1.0,15,0.01,static,off,0.0,Shellcode,known,1143,1143,100.0,True
+unsw,standard,0,1.0,15,0.01,static,off,0.0,Worms,known,132,132,100.0,True
+unsw,standard,0,1.0,15,0.01,naive,off,0.0,Analysis,known,1853,52,2.8062601187263896,True
+unsw,standard,0,1.0,15,0.01,naive,off,0.0,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,0,1.0,15,0.01,naive,off,0.0,DoS,known,12682,117,0.9225674183882668,True
+unsw,standard,0,1.0,15,0.01,naive,off,0.0,Exploits,known,34446,636,1.8463682285316148,True
+unsw,standard,0,1.0,15,0.01,naive,off,0.0,Fuzzers,known,17408,989,5.681295955882353,True
+unsw,standard,0,1.0,15,0.01,naive,off,0.0,Generic,known,191961,52139,27.1612462948203,True
+unsw,standard,0,1.0,15,0.01,naive,off,0.0,Reconnaissance,known,10796,2401,22.239718414227493,True
+unsw,standard,0,1.0,15,0.01,naive,off,0.0,Shellcode,known,1143,41,3.5870516185476817,True
+unsw,standard,0,1.0,15,0.01,naive,off,0.0,Worms,known,132,3,2.272727272727273,True
+unsw,standard,0,1.0,15,0.01,flow_review,off,0.0,Analysis,known,1853,52,2.8062601187263896,True
+unsw,standard,0,1.0,15,0.01,flow_review,off,0.0,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,0,1.0,15,0.01,flow_review,off,0.0,DoS,known,12682,117,0.9225674183882668,True
+unsw,standard,0,1.0,15,0.01,flow_review,off,0.0,Exploits,known,34446,636,1.8463682285316148,True
+unsw,standard,0,1.0,15,0.01,flow_review,off,0.0,Fuzzers,known,17408,1091,6.267233455882353,True
+unsw,standard,0,1.0,15,0.01,flow_review,off,0.0,Generic,known,191961,52164,27.174269773547753,True
+unsw,standard,0,1.0,15,0.01,flow_review,off,0.0,Reconnaissance,known,10796,2469,22.86958132641719,True
+unsw,standard,0,1.0,15,0.01,flow_review,off,0.0,Shellcode,known,1143,43,3.7620297462817147,True
+unsw,standard,0,1.0,15,0.01,flow_review,off,0.0,Worms,known,132,3,2.272727272727273,True
+unsw,standard,0,1.0,15,0.01,clear,off,0.0,Analysis,known,1853,1853,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,off,0.0,Backdoor,known,1492,1492,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,off,0.0,DoS,known,12682,12682,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,off,0.0,Exploits,known,34446,34446,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,off,0.0,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,off,0.0,Generic,known,191961,191961,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,off,0.0,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,off,0.0,Shellcode,known,1143,1143,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,off,0.0,Worms,known,132,132,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,off,0.0,Analysis,known,1853,1853,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,off,0.0,Backdoor,known,1492,1492,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,off,0.0,DoS,known,12682,12682,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,off,0.0,Exploits,known,34446,34446,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,off,0.0,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,off,0.0,Generic,known,191961,191961,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,off,0.0,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,off,0.0,Shellcode,known,1143,1143,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,off,0.0,Worms,known,132,132,100.0,True
+unsw,standard,0,1.0,15,0.01,static,flow,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,0,1.0,15,0.01,static,flow,0.2,Backdoor,known,1492,1492,100.0,True
+unsw,standard,0,1.0,15,0.01,static,flow,0.2,DoS,known,12682,12682,100.0,True
+unsw,standard,0,1.0,15,0.01,static,flow,0.2,Exploits,known,34446,34446,100.0,True
+unsw,standard,0,1.0,15,0.01,static,flow,0.2,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,0,1.0,15,0.01,static,flow,0.2,Generic,known,191961,191961,100.0,True
+unsw,standard,0,1.0,15,0.01,static,flow,0.2,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,0,1.0,15,0.01,static,flow,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,0,1.0,15,0.01,static,flow,0.2,Worms,known,132,132,100.0,True
+unsw,standard,0,1.0,15,0.01,naive,flow,0.2,Analysis,known,1853,56,3.0221262817053427,True
+unsw,standard,0,1.0,15,0.01,naive,flow,0.2,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,0,1.0,15,0.01,naive,flow,0.2,DoS,known,12682,120,0.9462229932187353,True
+unsw,standard,0,1.0,15,0.01,naive,flow,0.2,Exploits,known,34446,637,1.8492713232305638,True
+unsw,standard,0,1.0,15,0.01,naive,flow,0.2,Fuzzers,known,17408,829,4.762178308823529,True
+unsw,standard,0,1.0,15,0.01,naive,flow,0.2,Generic,known,191961,52175,27.18000010418783,True
+unsw,standard,0,1.0,15,0.01,naive,flow,0.2,Reconnaissance,known,10796,2260,20.933679140422377,True
+unsw,standard,0,1.0,15,0.01,naive,flow,0.2,Shellcode,known,1143,39,3.4120734908136483,True
+unsw,standard,0,1.0,15,0.01,naive,flow,0.2,Worms,known,132,3,2.272727272727273,True
+unsw,standard,0,1.0,15,0.01,flow_review,flow,0.2,Analysis,known,1853,56,3.0221262817053427,True
+unsw,standard,0,1.0,15,0.01,flow_review,flow,0.2,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,0,1.0,15,0.01,flow_review,flow,0.2,DoS,known,12682,120,0.9462229932187353,True
+unsw,standard,0,1.0,15,0.01,flow_review,flow,0.2,Exploits,known,34446,637,1.8492713232305638,True
+unsw,standard,0,1.0,15,0.01,flow_review,flow,0.2,Fuzzers,known,17408,905,5.198759191176471,True
+unsw,standard,0,1.0,15,0.01,flow_review,flow,0.2,Generic,known,191961,52163,27.173748834398655,True
+unsw,standard,0,1.0,15,0.01,flow_review,flow,0.2,Reconnaissance,known,10796,2321,21.49870322341608,True
+unsw,standard,0,1.0,15,0.01,flow_review,flow,0.2,Shellcode,known,1143,39,3.4120734908136483,True
+unsw,standard,0,1.0,15,0.01,flow_review,flow,0.2,Worms,known,132,3,2.272727272727273,True
+unsw,standard,0,1.0,15,0.01,clear,flow,0.2,Analysis,known,1853,414,22.34214786832164,True
+unsw,standard,0,1.0,15,0.01,clear,flow,0.2,Backdoor,known,1492,140,9.383378016085791,True
+unsw,standard,0,1.0,15,0.01,clear,flow,0.2,DoS,known,12682,2740,21.605425011827787,True
+unsw,standard,0,1.0,15,0.01,clear,flow,0.2,Exploits,known,34446,9752,28.310979504151426,True
+unsw,standard,0,1.0,15,0.01,clear,flow,0.2,Fuzzers,known,17408,7412,42.578125,True
+unsw,standard,0,1.0,15,0.01,clear,flow,0.2,Generic,known,191961,188655,98.27777517308203,True
+unsw,standard,0,1.0,15,0.01,clear,flow,0.2,Reconnaissance,known,10796,7409,68.62726935902187,True
+unsw,standard,0,1.0,15,0.01,clear,flow,0.2,Shellcode,known,1143,379,33.1583552055993,True
+unsw,standard,0,1.0,15,0.01,clear,flow,0.2,Worms,known,132,38,28.78787878787879,True
+unsw,standard,0,1.0,15,0.01,oracle,flow,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,flow,0.2,Backdoor,known,1492,1492,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,flow,0.2,DoS,known,12682,12682,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,flow,0.2,Exploits,known,34446,34446,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,flow,0.2,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,flow,0.2,Generic,known,191961,191961,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,flow,0.2,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,flow,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,flow,0.2,Worms,known,132,132,100.0,True
+unsw,standard,0,1.0,15,0.01,static,group,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,0,1.0,15,0.01,static,group,0.2,Backdoor,known,1492,1492,100.0,True
+unsw,standard,0,1.0,15,0.01,static,group,0.2,DoS,known,12682,12682,100.0,True
+unsw,standard,0,1.0,15,0.01,static,group,0.2,Exploits,known,34446,34446,100.0,True
+unsw,standard,0,1.0,15,0.01,static,group,0.2,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,0,1.0,15,0.01,static,group,0.2,Generic,known,191961,191961,100.0,True
+unsw,standard,0,1.0,15,0.01,static,group,0.2,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,0,1.0,15,0.01,static,group,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,0,1.0,15,0.01,static,group,0.2,Worms,known,132,132,100.0,True
+unsw,standard,0,1.0,15,0.01,naive,group,0.2,Analysis,known,1853,164,8.850512682137076,True
+unsw,standard,0,1.0,15,0.01,naive,group,0.2,Backdoor,known,1492,163,10.924932975871315,True
+unsw,standard,0,1.0,15,0.01,naive,group,0.2,DoS,known,12682,1147,9.044314776849077,True
+unsw,standard,0,1.0,15,0.01,naive,group,0.2,Exploits,known,34446,3425,9.943099343900599,True
+unsw,standard,0,1.0,15,0.01,naive,group,0.2,Fuzzers,known,17408,2271,13.045726102941176,True
+unsw,standard,0,1.0,15,0.01,naive,group,0.2,Generic,known,191961,68868,35.87603732008064,True
+unsw,standard,0,1.0,15,0.01,naive,group,0.2,Reconnaissance,known,10796,2968,27.49166357910337,True
+unsw,standard,0,1.0,15,0.01,naive,group,0.2,Shellcode,known,1143,139,12.160979877515311,True
+unsw,standard,0,1.0,15,0.01,naive,group,0.2,Worms,known,132,10,7.575757575757576,True
+unsw,standard,0,1.0,15,0.01,flow_review,group,0.2,Analysis,known,1853,164,8.850512682137076,True
+unsw,standard,0,1.0,15,0.01,flow_review,group,0.2,Backdoor,known,1492,163,10.924932975871315,True
+unsw,standard,0,1.0,15,0.01,flow_review,group,0.2,DoS,known,12682,1150,9.067970351679547,True
+unsw,standard,0,1.0,15,0.01,flow_review,group,0.2,Exploits,known,34446,3451,10.018579806073275,True
+unsw,standard,0,1.0,15,0.01,flow_review,group,0.2,Fuzzers,known,17408,2390,13.729319852941176,True
+unsw,standard,0,1.0,15,0.01,flow_review,group,0.2,Generic,known,191961,68969,35.928652174139536,True
+unsw,standard,0,1.0,15,0.01,flow_review,group,0.2,Reconnaissance,known,10796,3061,28.353093738421638,True
+unsw,standard,0,1.0,15,0.01,flow_review,group,0.2,Shellcode,known,1143,141,12.335958005249344,True
+unsw,standard,0,1.0,15,0.01,flow_review,group,0.2,Worms,known,132,12,9.090909090909092,True
+unsw,standard,0,1.0,15,0.01,clear,group,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,group,0.2,Backdoor,known,1492,1492,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,group,0.2,DoS,known,12682,12682,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,group,0.2,Exploits,known,34446,34446,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,group,0.2,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,group,0.2,Generic,known,191961,191961,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,group,0.2,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,group,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,0,1.0,15,0.01,clear,group,0.2,Worms,known,132,132,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,group,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,group,0.2,Backdoor,known,1492,1492,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,group,0.2,DoS,known,12682,12682,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,group,0.2,Exploits,known,34446,34446,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,group,0.2,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,group,0.2,Generic,known,191961,191961,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,group,0.2,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,group,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,0,1.0,15,0.01,oracle,group,0.2,Worms,known,132,132,100.0,True
+unsw,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Analysis,known,1853,1850,99.83810037776578,True
+unsw,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Backdoor,known,1492,1477,98.99463806970509,True
+unsw,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,DoS,known,12682,12590,99.27456237186564,True
+unsw,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Exploits,known,34446,34275,99.5035708064797,True
+unsw,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Fuzzers,known,17408,16996,97.63327205882354,True
+unsw,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Generic,known,191961,181016,94.29832101312246,True
+unsw,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Reconnaissance,known,10796,10726,99.35161170804001,True
+unsw,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Shellcode,known,1143,1143,100.0,True
+unsw,standard,1,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Worms,known,132,132,100.0,True
+unsw,standard,1,1.0,15,0.01,static,off,0.0,Analysis,known,1853,1850,99.83810037776578,True
+unsw,standard,1,1.0,15,0.01,static,off,0.0,Backdoor,known,1492,1477,98.99463806970509,True
+unsw,standard,1,1.0,15,0.01,static,off,0.0,DoS,known,12682,12592,99.29033275508594,True
+unsw,standard,1,1.0,15,0.01,static,off,0.0,Exploits,known,34446,34275,99.5035708064797,True
+unsw,standard,1,1.0,15,0.01,static,off,0.0,Fuzzers,known,17408,17393,99.91383272058823,True
+unsw,standard,1,1.0,15,0.01,static,off,0.0,Generic,known,191961,191946,99.99218591276353,True
+unsw,standard,1,1.0,15,0.01,static,off,0.0,Reconnaissance,known,10796,10772,99.77769544275658,True
+unsw,standard,1,1.0,15,0.01,static,off,0.0,Shellcode,known,1143,1143,100.0,True
+unsw,standard,1,1.0,15,0.01,static,off,0.0,Worms,known,132,132,100.0,True
+unsw,standard,1,1.0,15,0.01,naive,off,0.0,Analysis,known,1853,52,2.8062601187263896,True
+unsw,standard,1,1.0,15,0.01,naive,off,0.0,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,1,1.0,15,0.01,naive,off,0.0,DoS,known,12682,119,0.938337801608579,True
+unsw,standard,1,1.0,15,0.01,naive,off,0.0,Exploits,known,34446,637,1.8492713232305638,True
+unsw,standard,1,1.0,15,0.01,naive,off,0.0,Fuzzers,known,17408,1049,6.025965073529412,True
+unsw,standard,1,1.0,15,0.01,naive,off,0.0,Generic,known,191961,41598,21.67002672417835,True
+unsw,standard,1,1.0,15,0.01,naive,off,0.0,Reconnaissance,known,10796,2601,24.092256391256022,True
+unsw,standard,1,1.0,15,0.01,naive,off,0.0,Shellcode,known,1143,51,4.4619422572178475,True
+unsw,standard,1,1.0,15,0.01,naive,off,0.0,Worms,known,132,3,2.272727272727273,True
+unsw,standard,1,1.0,15,0.01,flow_review,off,0.0,Analysis,known,1853,52,2.8062601187263896,True
+unsw,standard,1,1.0,15,0.01,flow_review,off,0.0,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,1,1.0,15,0.01,flow_review,off,0.0,DoS,known,12682,119,0.938337801608579,True
+unsw,standard,1,1.0,15,0.01,flow_review,off,0.0,Exploits,known,34446,637,1.8492713232305638,True
+unsw,standard,1,1.0,15,0.01,flow_review,off,0.0,Fuzzers,known,17408,1133,6.508501838235294,True
+unsw,standard,1,1.0,15,0.01,flow_review,off,0.0,Generic,known,191961,48850,25.447877433437,True
+unsw,standard,1,1.0,15,0.01,flow_review,off,0.0,Reconnaissance,known,10796,2724,25.231567247128567,True
+unsw,standard,1,1.0,15,0.01,flow_review,off,0.0,Shellcode,known,1143,52,4.549431321084865,True
+unsw,standard,1,1.0,15,0.01,flow_review,off,0.0,Worms,known,132,3,2.272727272727273,True
+unsw,standard,1,1.0,15,0.01,clear,off,0.0,Analysis,known,1853,1850,99.83810037776578,True
+unsw,standard,1,1.0,15,0.01,clear,off,0.0,Backdoor,known,1492,1477,98.99463806970509,True
+unsw,standard,1,1.0,15,0.01,clear,off,0.0,DoS,known,12682,12592,99.29033275508594,True
+unsw,standard,1,1.0,15,0.01,clear,off,0.0,Exploits,known,34446,34275,99.5035708064797,True
+unsw,standard,1,1.0,15,0.01,clear,off,0.0,Fuzzers,known,17408,17393,99.91383272058823,True
+unsw,standard,1,1.0,15,0.01,clear,off,0.0,Generic,known,191961,191946,99.99218591276353,True
+unsw,standard,1,1.0,15,0.01,clear,off,0.0,Reconnaissance,known,10796,10772,99.77769544275658,True
+unsw,standard,1,1.0,15,0.01,clear,off,0.0,Shellcode,known,1143,1143,100.0,True
+unsw,standard,1,1.0,15,0.01,clear,off,0.0,Worms,known,132,132,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,off,0.0,Analysis,known,1853,1850,99.83810037776578,True
+unsw,standard,1,1.0,15,0.01,oracle,off,0.0,Backdoor,known,1492,1478,99.06166219839142,True
+unsw,standard,1,1.0,15,0.01,oracle,off,0.0,DoS,known,12682,12597,99.32975871313673,True
+unsw,standard,1,1.0,15,0.01,oracle,off,0.0,Exploits,known,34446,34286,99.53550484816815,True
+unsw,standard,1,1.0,15,0.01,oracle,off,0.0,Fuzzers,known,17408,17394,99.91957720588235,True
+unsw,standard,1,1.0,15,0.01,oracle,off,0.0,Generic,known,191961,191947,99.99270685191263,True
+unsw,standard,1,1.0,15,0.01,oracle,off,0.0,Reconnaissance,known,10796,10774,99.79622082252686,True
+unsw,standard,1,1.0,15,0.01,oracle,off,0.0,Shellcode,known,1143,1143,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,off,0.0,Worms,known,132,132,100.0,True
+unsw,standard,1,1.0,15,0.01,static,flow,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,1,1.0,15,0.01,static,flow,0.2,Backdoor,known,1492,1490,99.86595174262735,True
+unsw,standard,1,1.0,15,0.01,static,flow,0.2,DoS,known,12682,12672,99.92114808389844,True
+unsw,standard,1,1.0,15,0.01,static,flow,0.2,Exploits,known,34446,34424,99.93613191662313,True
+unsw,standard,1,1.0,15,0.01,static,flow,0.2,Fuzzers,known,17408,17406,99.98851102941177,True
+unsw,standard,1,1.0,15,0.01,static,flow,0.2,Generic,known,191961,191959,99.9989581217018,True
+unsw,standard,1,1.0,15,0.01,static,flow,0.2,Reconnaissance,known,10796,10792,99.96294924045942,True
+unsw,standard,1,1.0,15,0.01,static,flow,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,1,1.0,15,0.01,static,flow,0.2,Worms,known,132,132,100.0,True
+unsw,standard,1,1.0,15,0.01,naive,flow,0.2,Analysis,known,1853,56,3.0221262817053427,True
+unsw,standard,1,1.0,15,0.01,naive,flow,0.2,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,1,1.0,15,0.01,naive,flow,0.2,DoS,known,12682,121,0.9541081848288914,True
+unsw,standard,1,1.0,15,0.01,naive,flow,0.2,Exploits,known,34446,639,1.855077512628462,True
+unsw,standard,1,1.0,15,0.01,naive,flow,0.2,Fuzzers,known,17408,899,5.1642922794117645,True
+unsw,standard,1,1.0,15,0.01,naive,flow,0.2,Generic,known,191961,40464,21.079281729101222,True
+unsw,standard,1,1.0,15,0.01,naive,flow,0.2,Reconnaissance,known,10796,2176,20.155613190070397,True
+unsw,standard,1,1.0,15,0.01,naive,flow,0.2,Shellcode,known,1143,45,3.937007874015748,True
+unsw,standard,1,1.0,15,0.01,naive,flow,0.2,Worms,known,132,3,2.272727272727273,True
+unsw,standard,1,1.0,15,0.01,flow_review,flow,0.2,Analysis,known,1853,56,3.0221262817053427,True
+unsw,standard,1,1.0,15,0.01,flow_review,flow,0.2,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,1,1.0,15,0.01,flow_review,flow,0.2,DoS,known,12682,121,0.9541081848288914,True
+unsw,standard,1,1.0,15,0.01,flow_review,flow,0.2,Exploits,known,34446,639,1.855077512628462,True
+unsw,standard,1,1.0,15,0.01,flow_review,flow,0.2,Fuzzers,known,17408,987,5.669806985294118,True
+unsw,standard,1,1.0,15,0.01,flow_review,flow,0.2,Generic,known,191961,44364,23.1109444105834,True
+unsw,standard,1,1.0,15,0.01,flow_review,flow,0.2,Reconnaissance,known,10796,2351,21.77658391997036,True
+unsw,standard,1,1.0,15,0.01,flow_review,flow,0.2,Shellcode,known,1143,48,4.199475065616798,True
+unsw,standard,1,1.0,15,0.01,flow_review,flow,0.2,Worms,known,132,3,2.272727272727273,True
+unsw,standard,1,1.0,15,0.01,clear,flow,0.2,Analysis,known,1853,407,21.96438208310847,True
+unsw,standard,1,1.0,15,0.01,clear,flow,0.2,Backdoor,known,1492,141,9.450402144772118,True
+unsw,standard,1,1.0,15,0.01,clear,flow,0.2,DoS,known,12682,2742,21.6211953950481,True
+unsw,standard,1,1.0,15,0.01,clear,flow,0.2,Exploits,known,34446,9731,28.250014515473495,True
+unsw,standard,1,1.0,15,0.01,clear,flow,0.2,Fuzzers,known,17408,7679,44.11190257352941,True
+unsw,standard,1,1.0,15,0.01,clear,flow,0.2,Generic,known,191961,188609,98.25381197222353,True
+unsw,standard,1,1.0,15,0.01,clear,flow,0.2,Reconnaissance,known,10796,7420,68.72915894775844,True
+unsw,standard,1,1.0,15,0.01,clear,flow,0.2,Shellcode,known,1143,405,35.43307086614173,True
+unsw,standard,1,1.0,15,0.01,clear,flow,0.2,Worms,known,132,38,28.78787878787879,True
+unsw,standard,1,1.0,15,0.01,oracle,flow,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,flow,0.2,Backdoor,known,1492,1490,99.86595174262735,True
+unsw,standard,1,1.0,15,0.01,oracle,flow,0.2,DoS,known,12682,12672,99.92114808389844,True
+unsw,standard,1,1.0,15,0.01,oracle,flow,0.2,Exploits,known,34446,34424,99.93613191662313,True
+unsw,standard,1,1.0,15,0.01,oracle,flow,0.2,Fuzzers,known,17408,17406,99.98851102941177,True
+unsw,standard,1,1.0,15,0.01,oracle,flow,0.2,Generic,known,191961,191959,99.9989581217018,True
+unsw,standard,1,1.0,15,0.01,oracle,flow,0.2,Reconnaissance,known,10796,10792,99.96294924045942,True
+unsw,standard,1,1.0,15,0.01,oracle,flow,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,flow,0.2,Worms,known,132,132,100.0,True
+unsw,standard,1,1.0,15,0.01,static,group,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,1,1.0,15,0.01,static,group,0.2,Backdoor,known,1492,1489,99.79892761394102,True
+unsw,standard,1,1.0,15,0.01,static,group,0.2,DoS,known,12682,12661,99.83441097618672,True
+unsw,standard,1,1.0,15,0.01,static,group,0.2,Exploits,known,34446,34413,99.90419787493468,True
+unsw,standard,1,1.0,15,0.01,static,group,0.2,Fuzzers,known,17408,17405,99.98276654411765,True
+unsw,standard,1,1.0,15,0.01,static,group,0.2,Generic,known,191961,191958,99.9984371825527,True
+unsw,standard,1,1.0,15,0.01,static,group,0.2,Reconnaissance,known,10796,10793,99.97221193034457,True
+unsw,standard,1,1.0,15,0.01,static,group,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,1,1.0,15,0.01,static,group,0.2,Worms,known,132,132,100.0,True
+unsw,standard,1,1.0,15,0.01,naive,group,0.2,Analysis,known,1853,336,18.132757690232054,True
+unsw,standard,1,1.0,15,0.01,naive,group,0.2,Backdoor,known,1492,301,20.17426273458445,True
+unsw,standard,1,1.0,15,0.01,naive,group,0.2,DoS,known,12682,2165,17.071439835988013,True
+unsw,standard,1,1.0,15,0.01,naive,group,0.2,Exploits,known,34446,4423,12.84038785345178,True
+unsw,standard,1,1.0,15,0.01,naive,group,0.2,Fuzzers,known,17408,2498,14.349724264705882,True
+unsw,standard,1,1.0,15,0.01,naive,group,0.2,Generic,known,191961,51911,27.04247216882596,True
+unsw,standard,1,1.0,15,0.01,naive,group,0.2,Reconnaissance,known,10796,3139,29.075583549462763,True
+unsw,standard,1,1.0,15,0.01,naive,group,0.2,Shellcode,known,1143,126,11.023622047244094,True
+unsw,standard,1,1.0,15,0.01,naive,group,0.2,Worms,known,132,11,8.333333333333334,True
+unsw,standard,1,1.0,15,0.01,flow_review,group,0.2,Analysis,known,1853,336,18.132757690232054,True
+unsw,standard,1,1.0,15,0.01,flow_review,group,0.2,Backdoor,known,1492,301,20.17426273458445,True
+unsw,standard,1,1.0,15,0.01,flow_review,group,0.2,DoS,known,12682,2165,17.071439835988013,True
+unsw,standard,1,1.0,15,0.01,flow_review,group,0.2,Exploits,known,34446,4423,12.84038785345178,True
+unsw,standard,1,1.0,15,0.01,flow_review,group,0.2,Fuzzers,known,17408,2595,14.906939338235293,True
+unsw,standard,1,1.0,15,0.01,flow_review,group,0.2,Generic,known,191961,58417,30.431702272857507,True
+unsw,standard,1,1.0,15,0.01,flow_review,group,0.2,Reconnaissance,known,10796,3343,30.965172286031862,True
+unsw,standard,1,1.0,15,0.01,flow_review,group,0.2,Shellcode,known,1143,130,11.373578302712161,True
+unsw,standard,1,1.0,15,0.01,flow_review,group,0.2,Worms,known,132,11,8.333333333333334,True
+unsw,standard,1,1.0,15,0.01,clear,group,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,1,1.0,15,0.01,clear,group,0.2,Backdoor,known,1492,1489,99.79892761394102,True
+unsw,standard,1,1.0,15,0.01,clear,group,0.2,DoS,known,12682,12661,99.83441097618672,True
+unsw,standard,1,1.0,15,0.01,clear,group,0.2,Exploits,known,34446,34413,99.90419787493468,True
+unsw,standard,1,1.0,15,0.01,clear,group,0.2,Fuzzers,known,17408,17405,99.98276654411765,True
+unsw,standard,1,1.0,15,0.01,clear,group,0.2,Generic,known,191961,191958,99.9984371825527,True
+unsw,standard,1,1.0,15,0.01,clear,group,0.2,Reconnaissance,known,10796,10793,99.97221193034457,True
+unsw,standard,1,1.0,15,0.01,clear,group,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,1,1.0,15,0.01,clear,group,0.2,Worms,known,132,132,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,group,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,group,0.2,Backdoor,known,1492,1492,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,group,0.2,DoS,known,12682,12682,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,group,0.2,Exploits,known,34446,34446,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,group,0.2,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,group,0.2,Generic,known,191961,191961,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,group,0.2,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,group,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,1,1.0,15,0.01,oracle,group,0.2,Worms,known,132,132,100.0,True
+unsw,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Analysis,known,1853,1850,99.83810037776578,True
+unsw,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Backdoor,known,1492,1478,99.06166219839142,True
+unsw,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,DoS,known,12682,12597,99.32975871313673,True
+unsw,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Exploits,known,34446,34286,99.53550484816815,True
+unsw,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Fuzzers,known,17408,17390,99.89659926470588,True
+unsw,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Generic,known,191961,191755,99.89268653528582,True
+unsw,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Reconnaissance,known,10796,10652,98.66617265653946,True
+unsw,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Shellcode,known,1143,1143,100.0,True
+unsw,standard,2,1.0,15,0.01,Predictive entropy adapted to LightGBM,entropy,,Worms,known,132,132,100.0,True
+unsw,standard,2,1.0,15,0.01,static,off,0.0,Analysis,known,1853,1850,99.83810037776578,True
+unsw,standard,2,1.0,15,0.01,static,off,0.0,Backdoor,known,1492,1478,99.06166219839142,True
+unsw,standard,2,1.0,15,0.01,static,off,0.0,DoS,known,12682,12597,99.32975871313673,True
+unsw,standard,2,1.0,15,0.01,static,off,0.0,Exploits,known,34446,34286,99.53550484816815,True
+unsw,standard,2,1.0,15,0.01,static,off,0.0,Fuzzers,known,17408,17394,99.91957720588235,True
+unsw,standard,2,1.0,15,0.01,static,off,0.0,Generic,known,191961,191947,99.99270685191263,True
+unsw,standard,2,1.0,15,0.01,static,off,0.0,Reconnaissance,known,10796,10774,99.79622082252686,True
+unsw,standard,2,1.0,15,0.01,static,off,0.0,Shellcode,known,1143,1143,100.0,True
+unsw,standard,2,1.0,15,0.01,static,off,0.0,Worms,known,132,132,100.0,True
+unsw,standard,2,1.0,15,0.01,naive,off,0.0,Analysis,known,1853,52,2.8062601187263896,True
+unsw,standard,2,1.0,15,0.01,naive,off,0.0,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,2,1.0,15,0.01,naive,off,0.0,DoS,known,12682,113,0.8910266519476423,True
+unsw,standard,2,1.0,15,0.01,naive,off,0.0,Exploits,known,34446,638,1.8521744179295128,True
+unsw,standard,2,1.0,15,0.01,naive,off,0.0,Fuzzers,known,17408,1154,6.6291360294117645,True
+unsw,standard,2,1.0,15,0.01,naive,off,0.0,Generic,known,191961,8474,4.4144383494564,True
+unsw,standard,2,1.0,15,0.01,naive,off,0.0,Reconnaissance,known,10796,4948,45.83178955168581,True
+unsw,standard,2,1.0,15,0.01,naive,off,0.0,Shellcode,known,1143,52,4.549431321084865,True
+unsw,standard,2,1.0,15,0.01,naive,off,0.0,Worms,known,132,3,2.272727272727273,True
+unsw,standard,2,1.0,15,0.01,flow_review,off,0.0,Analysis,known,1853,52,2.8062601187263896,True
+unsw,standard,2,1.0,15,0.01,flow_review,off,0.0,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,2,1.0,15,0.01,flow_review,off,0.0,DoS,known,12682,113,0.8910266519476423,True
+unsw,standard,2,1.0,15,0.01,flow_review,off,0.0,Exploits,known,34446,638,1.8521744179295128,True
+unsw,standard,2,1.0,15,0.01,flow_review,off,0.0,Fuzzers,known,17408,1155,6.634880514705882,True
+unsw,standard,2,1.0,15,0.01,flow_review,off,0.0,Generic,known,191961,8464,4.4092289579654205,True
+unsw,standard,2,1.0,15,0.01,flow_review,off,0.0,Reconnaissance,known,10796,4947,45.82252686180067,True
+unsw,standard,2,1.0,15,0.01,flow_review,off,0.0,Shellcode,known,1143,52,4.549431321084865,True
+unsw,standard,2,1.0,15,0.01,flow_review,off,0.0,Worms,known,132,3,2.272727272727273,True
+unsw,standard,2,1.0,15,0.01,clear,off,0.0,Analysis,known,1853,1850,99.83810037776578,True
+unsw,standard,2,1.0,15,0.01,clear,off,0.0,Backdoor,known,1492,1478,99.06166219839142,True
+unsw,standard,2,1.0,15,0.01,clear,off,0.0,DoS,known,12682,12597,99.32975871313673,True
+unsw,standard,2,1.0,15,0.01,clear,off,0.0,Exploits,known,34446,34286,99.53550484816815,True
+unsw,standard,2,1.0,15,0.01,clear,off,0.0,Fuzzers,known,17408,17394,99.91957720588235,True
+unsw,standard,2,1.0,15,0.01,clear,off,0.0,Generic,known,191961,191947,99.99270685191263,True
+unsw,standard,2,1.0,15,0.01,clear,off,0.0,Reconnaissance,known,10796,10774,99.79622082252686,True
+unsw,standard,2,1.0,15,0.01,clear,off,0.0,Shellcode,known,1143,1143,100.0,True
+unsw,standard,2,1.0,15,0.01,clear,off,0.0,Worms,known,132,132,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,off,0.0,Analysis,known,1853,1850,99.83810037776578,True
+unsw,standard,2,1.0,15,0.01,oracle,off,0.0,Backdoor,known,1492,1480,99.19571045576407,True
+unsw,standard,2,1.0,15,0.01,oracle,off,0.0,DoS,known,12682,12607,99.4086106292383,True
+unsw,standard,2,1.0,15,0.01,oracle,off,0.0,Exploits,known,34446,34308,99.59937293154503,True
+unsw,standard,2,1.0,15,0.01,oracle,off,0.0,Fuzzers,known,17408,17396,99.9310661764706,True
+unsw,standard,2,1.0,15,0.01,oracle,off,0.0,Generic,known,191961,191949,99.99374873021083,True
+unsw,standard,2,1.0,15,0.01,oracle,off,0.0,Reconnaissance,known,10796,10778,99.83327158206744,True
+unsw,standard,2,1.0,15,0.01,oracle,off,0.0,Shellcode,known,1143,1143,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,off,0.0,Worms,known,132,132,100.0,True
+unsw,standard,2,1.0,15,0.01,static,flow,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,2,1.0,15,0.01,static,flow,0.2,Backdoor,known,1492,1490,99.86595174262735,True
+unsw,standard,2,1.0,15,0.01,static,flow,0.2,DoS,known,12682,12672,99.92114808389844,True
+unsw,standard,2,1.0,15,0.01,static,flow,0.2,Exploits,known,34446,34424,99.93613191662313,True
+unsw,standard,2,1.0,15,0.01,static,flow,0.2,Fuzzers,known,17408,17406,99.98851102941177,True
+unsw,standard,2,1.0,15,0.01,static,flow,0.2,Generic,known,191961,191959,99.9989581217018,True
+unsw,standard,2,1.0,15,0.01,static,flow,0.2,Reconnaissance,known,10796,10792,99.96294924045942,True
+unsw,standard,2,1.0,15,0.01,static,flow,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,2,1.0,15,0.01,static,flow,0.2,Worms,known,132,132,100.0,True
+unsw,standard,2,1.0,15,0.01,naive,flow,0.2,Analysis,known,1853,62,3.3459255261737724,True
+unsw,standard,2,1.0,15,0.01,naive,flow,0.2,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,2,1.0,15,0.01,naive,flow,0.2,DoS,known,12682,113,0.8910266519476423,True
+unsw,standard,2,1.0,15,0.01,naive,flow,0.2,Exploits,known,34446,637,1.8492713232305638,True
+unsw,standard,2,1.0,15,0.01,naive,flow,0.2,Fuzzers,known,17408,839,4.819623161764706,True
+unsw,standard,2,1.0,15,0.01,naive,flow,0.2,Generic,known,191961,27619,14.387818358937492,True
+unsw,standard,2,1.0,15,0.01,naive,flow,0.2,Reconnaissance,known,10796,4342,40.21859948128937,True
+unsw,standard,2,1.0,15,0.01,naive,flow,0.2,Shellcode,known,1143,46,4.024496937882764,True
+unsw,standard,2,1.0,15,0.01,naive,flow,0.2,Worms,known,132,3,2.272727272727273,True
+unsw,standard,2,1.0,15,0.01,flow_review,flow,0.2,Analysis,known,1853,62,3.3459255261737724,True
+unsw,standard,2,1.0,15,0.01,flow_review,flow,0.2,Backdoor,known,1492,12,0.8042895442359249,True
+unsw,standard,2,1.0,15,0.01,flow_review,flow,0.2,DoS,known,12682,113,0.8910266519476423,True
+unsw,standard,2,1.0,15,0.01,flow_review,flow,0.2,Exploits,known,34446,637,1.8492713232305638,True
+unsw,standard,2,1.0,15,0.01,flow_review,flow,0.2,Fuzzers,known,17408,845,4.854090073529412,True
+unsw,standard,2,1.0,15,0.01,flow_review,flow,0.2,Generic,known,191961,27620,14.38833929808659,True
+unsw,standard,2,1.0,15,0.01,flow_review,flow,0.2,Reconnaissance,known,10796,4344,40.237124861059655,True
+unsw,standard,2,1.0,15,0.01,flow_review,flow,0.2,Shellcode,known,1143,46,4.024496937882764,True
+unsw,standard,2,1.0,15,0.01,flow_review,flow,0.2,Worms,known,132,3,2.272727272727273,True
+unsw,standard,2,1.0,15,0.01,clear,flow,0.2,Analysis,known,1853,836,45.11602806260119,True
+unsw,standard,2,1.0,15,0.01,clear,flow,0.2,Backdoor,known,1492,485,32.506702412868634,True
+unsw,standard,2,1.0,15,0.01,clear,flow,0.2,DoS,known,12682,5056,39.86752878094938,True
+unsw,standard,2,1.0,15,0.01,clear,flow,0.2,Exploits,known,34446,16858,48.94037043488358,True
+unsw,standard,2,1.0,15,0.01,clear,flow,0.2,Fuzzers,known,17408,10370,59.5703125,True
+unsw,standard,2,1.0,15,0.01,clear,flow,0.2,Generic,known,191961,135316,70.49140189934414,True
+unsw,standard,2,1.0,15,0.01,clear,flow,0.2,Reconnaissance,known,10796,8442,78.19562801037421,True
+unsw,standard,2,1.0,15,0.01,clear,flow,0.2,Shellcode,known,1143,604,52.84339457567804,True
+unsw,standard,2,1.0,15,0.01,clear,flow,0.2,Worms,known,132,63,47.72727272727273,True
+unsw,standard,2,1.0,15,0.01,oracle,flow,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,flow,0.2,Backdoor,known,1492,1492,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,flow,0.2,DoS,known,12682,12682,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,flow,0.2,Exploits,known,34446,34446,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,flow,0.2,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,flow,0.2,Generic,known,191961,191961,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,flow,0.2,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,flow,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,flow,0.2,Worms,known,132,132,100.0,True
+unsw,standard,2,1.0,15,0.01,static,group,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,2,1.0,15,0.01,static,group,0.2,Backdoor,known,1492,1492,100.0,True
+unsw,standard,2,1.0,15,0.01,static,group,0.2,DoS,known,12682,12682,100.0,True
+unsw,standard,2,1.0,15,0.01,static,group,0.2,Exploits,known,34446,34446,100.0,True
+unsw,standard,2,1.0,15,0.01,static,group,0.2,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,2,1.0,15,0.01,static,group,0.2,Generic,known,191961,191961,100.0,True
+unsw,standard,2,1.0,15,0.01,static,group,0.2,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,2,1.0,15,0.01,static,group,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,2,1.0,15,0.01,static,group,0.2,Worms,known,132,132,100.0,True
+unsw,standard,2,1.0,15,0.01,naive,group,0.2,Analysis,known,1853,284,15.326497571505666,True
+unsw,standard,2,1.0,15,0.01,naive,group,0.2,Backdoor,known,1492,290,19.43699731903485,True
+unsw,standard,2,1.0,15,0.01,naive,group,0.2,DoS,known,12682,2113,16.661409872259895,True
+unsw,standard,2,1.0,15,0.01,naive,group,0.2,Exploits,known,34446,4317,12.532659815363177,True
+unsw,standard,2,1.0,15,0.01,naive,group,0.2,Fuzzers,known,17408,2516,14.453125,True
+unsw,standard,2,1.0,15,0.01,naive,group,0.2,Generic,known,191961,34446,17.944269929829495,True
+unsw,standard,2,1.0,15,0.01,naive,group,0.2,Reconnaissance,known,10796,5064,46.906261578362354,True
+unsw,standard,2,1.0,15,0.01,naive,group,0.2,Shellcode,known,1143,136,11.89851268591426,True
+unsw,standard,2,1.0,15,0.01,naive,group,0.2,Worms,known,132,9,6.818181818181818,True
+unsw,standard,2,1.0,15,0.01,flow_review,group,0.2,Analysis,known,1853,534,28.818132757690233,True
+unsw,standard,2,1.0,15,0.01,flow_review,group,0.2,Backdoor,known,1492,295,19.77211796246649,True
+unsw,standard,2,1.0,15,0.01,flow_review,group,0.2,DoS,known,12682,3647,28.757293802239396,True
+unsw,standard,2,1.0,15,0.01,flow_review,group,0.2,Exploits,known,34446,7354,21.34935841607153,True
+unsw,standard,2,1.0,15,0.01,flow_review,group,0.2,Fuzzers,known,17408,3039,17.45749080882353,True
+unsw,standard,2,1.0,15,0.01,flow_review,group,0.2,Generic,known,191961,42705,22.246706362229826,True
+unsw,standard,2,1.0,15,0.01,flow_review,group,0.2,Reconnaissance,known,10796,5495,50.89848091885884,True
+unsw,standard,2,1.0,15,0.01,flow_review,group,0.2,Shellcode,known,1143,149,13.035870516185478,True
+unsw,standard,2,1.0,15,0.01,flow_review,group,0.2,Worms,known,132,10,7.575757575757576,True
+unsw,standard,2,1.0,15,0.01,clear,group,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,2,1.0,15,0.01,clear,group,0.2,Backdoor,known,1492,1492,100.0,True
+unsw,standard,2,1.0,15,0.01,clear,group,0.2,DoS,known,12682,12682,100.0,True
+unsw,standard,2,1.0,15,0.01,clear,group,0.2,Exploits,known,34446,34446,100.0,True
+unsw,standard,2,1.0,15,0.01,clear,group,0.2,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,2,1.0,15,0.01,clear,group,0.2,Generic,known,191961,191961,100.0,True
+unsw,standard,2,1.0,15,0.01,clear,group,0.2,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,2,1.0,15,0.01,clear,group,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,2,1.0,15,0.01,clear,group,0.2,Worms,known,132,132,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,group,0.2,Analysis,known,1853,1853,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,group,0.2,Backdoor,known,1492,1492,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,group,0.2,DoS,known,12682,12682,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,group,0.2,Exploits,known,34446,34446,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,group,0.2,Fuzzers,known,17408,17408,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,group,0.2,Generic,known,191961,191961,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,group,0.2,Reconnaissance,known,10796,10796,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,group,0.2,Shellcode,known,1143,1143,100.0,True
+unsw,standard,2,1.0,15,0.01,oracle,group,0.2,Worms,known,132,132,100.0,True

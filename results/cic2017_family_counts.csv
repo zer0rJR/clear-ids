@@ -1,0 +1,17 @@
+family,train,c1,c2,val,test
+BENIGN,1288737.0,43704.0,43032.0,87367.0,118508.0
+Botnet,0.0,0.0,0.0,53.0,0.0
+DDoS,0.0,0.0,0.0,0.0,95144.0
+DoS GoldenEye,7567.0,0.0,0.0,0.0,0.0
+DoS Hulk,158468.0,0.0,0.0,0.0,0.0
+DoS Slowhttptest,1740.0,0.0,0.0,0.0,0.0
+DoS Slowloris,3859.0,0.0,0.0,0.0,0.0
+FTP-Patator,3972.0,0.0,0.0,0.0,0.0
+Heartbleed,11.0,0.0,0.0,0.0,0.0
+Infiltration,36.0,0.0,0.0,0.0,0.0
+Infiltration - Portscan,71767.0,0.0,0.0,0.0,0.0
+Portscan,0.0,0.0,0.0,0.0,159066.0
+SSH-Patator,2961.0,0.0,0.0,0.0,0.0
+Web Attack - Brute Force,73.0,0.0,0.0,0.0,0.0
+Web Attack - SQL Injection,13.0,0.0,0.0,0.0,0.0
+Web Attack - XSS,18.0,0.0,0.0,0.0,0.0
