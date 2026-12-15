@@ -2,7 +2,7 @@
 
 **A Two-Stage Hybrid Framework with Contamination-Aware Online Conformal Thresholds**
 
-Final Year Design Project (B.Sc. in CSE), Daffodil International University — defended December 2026
+B.Sc. thesis (Final Year Design Project), Department of CSE, Daffodil International University — defended December 2026
 
 **Authors:** Md. Jihadul Islam · Alvhi Hasan
 **Supervisor:** Abdullah Al-Amin, Lecturer, Dept. of CSE, DIU · **Co-supervisor:** Md. Ashraful Islam Talukder, Lecturer, Dept. of CSE, DIU
